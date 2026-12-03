@@ -1,0 +1,7 @@
+metrics_to_run:
+  - final_response_quality
+  - hallucination
+
+thresholds:
+  final_response_quality: 0.8
+  hallucination: 0.8

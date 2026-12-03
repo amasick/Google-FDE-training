@@ -1,0 +1,48 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "fastapi_pydantic_startup_500",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Our FastAPI service started returning HTTP 500 on startup right after we bumped dependencies, with a PydanticUserError. Have we seen this before and how was it fixed?"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "postgres_too_many_connections",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "We are seeing intermittent 'FATAL: sorry, too many clients already' errors from PostgreSQL under load. Any known incident and resolution?"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "multi_issue_gunicorn_and_keyerror",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Two things are breaking in staging: gunicorn workers are timing out under load, and another service crashes on startup with a KeyError reading an environment variable. Have we seen either of these before and how were they resolved?"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_novel_issue",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Our custom quantum-flux-capacitor FPGA driver panics with error code 0xDEADBEEF on Solaris SPARC. Is there a matching bug in our database?"
+          }
+        ]
+      }
+    }
+  ]
+}
